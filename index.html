@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tapzy: Masana dokun, siparişin gelsin</title>
+<meta name="description" content="Tapzy, kafe ve restoranlar için NFC ile açılan dijital menü, masadan sipariş ve ödeme. Uygulama indirmeden, garson beklemeden.">
+<meta name="theme-color" content="#060E1B">
+<meta property="og:title" content="Tapzy: Masana dokun, siparişin gelsin">
+<meta property="og:description" content="NFC ile açılan menü, masadan sipariş ve ödeme. Kafeler ve restoranlar için.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1FE0BF"/><stop offset="1" stop-color="#FF8A3D"/>
+    </linearGradient>
+  </defs>
+  <symbol id="mark" viewBox="0 0 40 40">
+    <rect width="40" height="40" rx="12" fill="url(#tg)"/>
+    <g fill="none" stroke="#05161F" stroke-width="3" stroke-linecap="round">
+      <path d="M13 20a7 7 0 0 1 7 7"/><path d="M13 14a13 13 0 0 1 13 13"/><path d="M13 8a19 19 0 0 1 19 19"/>
+    </g>
+    <circle cx="13" cy="27" r="3" fill="#05161F"/>
+  </symbol>
+  <symbol id="nfc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M7 8.5c1.2 2 1.2 5 0 7"/><path d="M10.5 6.5c2 3.2 2 7.8 0 11"/><path d="M14 4.5c2.8 4.4 2.8 10.6 0 15"/></g></symbol>
+  <symbol id="list" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></g></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3.5"/><path d="M2.5 10h19M6.5 15h4"/></g></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="orbs" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i></div>
+
+<header class="nav glass">
+  <a class="brand" href="#top" aria-label="Tapzy ana sayfa">
+    <svg class="mark" aria-hidden="true"><use href="#mark"/></svg>
+    <span>tapzy</span>
+  </a>
+  <nav class="links" aria-label="Sayfa bölümleri">
+    <a href="#nasil">Nasıl çalışır</a>
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#paketler">Paketler</a>
+    <a href="#sss">Sık sorulanlar</a>
+  </nav>
+  <a class="btn primary sm" href="#pilot">Pilota katıl</a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="rise" style="--i:0">Masana dokun,<br>siparişin gelsin.</h1>
+        <p class="lead rise" style="--i:1">Tapzy, kafe ve restoranlarda telefonu masadaki standa yaklaştırınca menüyü açar. Sipariş verilir, hesap ödenir. Uygulama indirmek yok, garson beklemek yok.</p>
+        <div class="cta rise" style="--i:2">
+          <a class="btn primary" href="#pilot">Ücretsiz pilota katıl</a>
+          <a class="btn ghost" href="#nasil">Nasıl çalışır</a>
+        </div>
+        <p class="note rise" style="--i:3">
+          <svg class="ic" aria-hidden="true"><use href="#check"/></svg>
+          Her telefonda çalışır: NFC yoksa aynı standdaki QR kod devreye girer.
+        </p>
+      </div>
+
+      <div class="stage" role="img" aria-label="Telefon masadaki Tapzy standına yaklaşıyor ve kafenin menüsü açılıyor">
+        <i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i>
+        <div class="phone">
+          <div class="screen">
+            <div class="scr scr-a">
+              <svg class="nfc-big"><use href="#nfc"/></svg>
+              <p>Telefonu masadaki<br>Tapzy'ye yaklaştır</p>
+            </div>
+            <div class="scr scr-b">
+              <div class="cafe"><b>Lale Kafe</b><span>Masa 7</span></div>
+              <div class="chips"><span class="on">Sıcak</span><span>Soğuk</span><span>Tatlı</span></div>
+              <ul class="menu">
+                <li><span class="ph p1"></span><div><b>Flat White</b><small>95 ₺</small></div><em class="add a1">+</em></li>
+                <li><span class="ph p2"></span><div><b>San Sebastian</b><small>135 ₺</small></div><em class="add a2">+</em></li>
+                <li><span class="ph p3"></span><div><b>Filtre Kahve</b><small>80 ₺</small></div><em class="add">+</em></li>
+              </ul>
+              <div class="cart"><span>2 ürün · 230 ₺</span><b>Öde</b></div>
+            </div>
+          </div>
+        </div>
+        <div class="stand">
+          <svg class="nfc-stand"><use href="#nfc"/></svg>
+          <span class="led"></span>
+          <small>tapzy</small>
+        </div>
+        <div class="toast glass"><svg class="ic"><use href="#check"/></svg>Menü açıldı</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="nasil">
+    <div class="wrap">
+      <h2 class="reveal">Üç adımda sipariş.</h2>
+      <p class="sub reveal">Müşteri hiçbir şey kurmaz. Telefonun kamerası ya da NFC'si yeter.</p>
+      <ol class="steps">
+        <li class="glass step reveal">
+          <span class="ico"><svg><use href="#nfc"/></svg></span>
+          <h3><span class="n">1</span>Dokun</h3>
+          <p>Telefonu masadaki Tapzy standına yaklaştır. Menü tarayıcıda anında açılır.</p>
+        </li>
+        <li class="glass step reveal">
+          <span class="ico"><svg><use href="#list"/></svg></span>
+          <h3><span class="n">2</span>Seç</h3>
+          <p>Fotoğraflı menüden ürünleri sepete ekle, not yaz, dilini seç.</p>
+        </li>
+        <li class="glass step reveal">
+          <span class="ico"><svg><use href="#card"/></svg></span>
+          <h3><span class="n">3</span>Öde</h3>
+          <p>Hesabı masadan öde ya da garsona bırak. İstersen arkadaşlarınla böl.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="ozellikler">
+    <div class="wrap">
+      <h2 class="reveal">Kasadaki kuyruk kısalır, masa dolu kalır.</h2>
+      <p class="sub reveal">Kafe sahibi için gereken her şey tek panelde. Aşağıdaki ekranlar örnektir.</p>
+
+      <div class="bento">
+        <article class="glass card b-menu reveal">
+          <h3>Menü saniyeler içinde güncellenir</h3>
+          <p>Fiyatı değiştir, ürünü "tükendi" yap. Basılı menü yenilemeye gerek kalmaz.</p>
+          <div class="mini editor" aria-hidden="true">
+            <div class="row"><span class="ph p1"></span><b>Flat White</b><span class="price">95 ₺</span><span class="sw on"></span></div>
+            <div class="row"><span class="ph p2"></span><b>San Sebastian</b><span class="price">135 ₺</span><span class="sw on"></span></div>
+            <div class="row"><span class="ph p3"></span><b>Filtre Kahve</b><span class="price">80 ₺</span><span class="sw on"></span></div>
+            <div class="row dim"><span class="ph p4"></span><b>Limonata</b><span class="price">70 ₺</span><span class="sw"></span></div>
+          </div>
+        </article>
+
+        <article class="glass card b-order reveal">
+          <h3>Sipariş mutfağa anında düşer</h3>
+          <p>Garson yetişemese de masa beklemez.</p>
+          <div class="mini ticket" aria-hidden="true">
+            <div class="tk-head"><b>Masa 7</b><span class="badge">Hazırlanıyor</span></div>
+            <div class="tk-line"><span>2 × Flat White</span></div>
+            <div class="tk-line"><span>1 × San Sebastian</span></div>
+          </div>
+        </article>
+
+        <article class="glass card b-split reveal">
+          <h3>Hesap kişilere bölünür</h3>
+          <p>Kimse hesap makinesi çıkarmaz.</p>
+          <div class="mini split" aria-hidden="true">
+            <span><i class="av a">A</i>Ayşe<b>77 ₺</b></span>
+            <span><i class="av b">C</i>Can<b>77 ₺</b></span>
+            <span><i class="av c">D</i>Deniz<b>76 ₺</b></span>
+          </div>
+        </article>
+
+        <article class="glass card b-lang reveal">
+          <h3>Turist de rahat sipariş verir</h3>
+          <p>Menü, müşterinin telefonunun diliyle açılır.</p>
+          <div class="mini langs" aria-hidden="true"><span class="on">TR</span><span>EN</span><span>DE</span><span>AR</span><span>RU</span></div>
+        </article>
+
+        <article class="glass card b-stats reveal">
+          <h3>Ne sattığını görürsün</h3>
+          <p>Masa bazlı satış ve en çok sipariş edilen ürünler. Ek satış önerileri de buradan yönetilir.</p>
+          <div class="mini bars" aria-hidden="true">
+            <div><span>San Sebastian</span><i style="--w:92%"></i></div>
+            <div><span>Flat White</span><i style="--w:74%"></i></div>
+            <div><span>Filtre Kahve</span><i style="--w:48%"></i></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="paketler">
+    <div class="wrap">
+      <h2 class="reveal">Küçük başla, büyüt.</h2>
+      <p class="sub reveal">Pilot dönemde ücretsiz. Fiyatları pilot sonrası kafe sahipleriyle birlikte belirleyeceğiz.</p>
+
+      <div class="plans">
+        <article class="glass plan reveal">
+          <h3>Başlangıç</h3>
+          <p class="tag">Dijital menü</p>
+          <ul class="ticks">
+            <li><svg><use href="#check"/></svg>NFC stand ve QR yedek</li>
+            <li><svg><use href="#check"/></svg>Fotoğraflı, kategorili menü</li>
+            <li><svg><use href="#check"/></svg>Fiyat ve ürünü kendin güncelle</li>
+            <li><svg><use href="#check"/></svg>Türkçe ve İngilizce</li>
+            <li><svg><use href="#check"/></svg>Menü kaç kez açıldı</li>
+          </ul>
+          <p class="price-note">Pilotta ücretsiz</p>
+        </article>
+
+        <article class="glass plan feat reveal">
+          <h3>Sipariş</h3>
+          <p class="tag">Asıl paket</p>
+          <ul class="ticks">
+            <li><svg><use href="#check"/></svg>Başlangıç paketinin tamamı</li>
+            <li><svg><use href="#check"/></svg>Masadan sipariş</li>
+            <li><svg><use href="#check"/></svg>Mutfak ve kasa ekranı</li>
+            <li><svg><use href="#check"/></svg>Garson çağır, hesap iste</li>
+            <li><svg><use href="#check"/></svg>Masa bazlı satış raporu</li>
+          </ul>
+          <p class="price-note">Pilotta ücretsiz</p>
+        </article>
+
+        <article class="glass plan reveal">
+          <h3>Ödeme</h3>
+          <p class="tag">Geliştiriliyor</p>
+          <ul class="ticks">
+            <li><svg><use href="#check"/></svg>Sipariş paketinin tamamı</li>
+            <li><svg><use href="#check"/></svg>Masadan online ödeme</li>
+            <li><svg><use href="#check"/></svg>Hesap bölme</li>
+            <li><svg><use href="#check"/></svg>Sadakat ve kampanyalar</li>
+            <li><svg><use href="#check"/></svg>Çok şubeli yönetim</li>
+          </ul>
+          <p class="price-note">Çok yakında</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="sss">
+    <div class="wrap narrow">
+      <h2 class="reveal">Sık sorulanlar</h2>
+      <div class="faq reveal">
+        <details>
+          <summary>Müşterinin telefonunda NFC yoksa?</summary>
+          <p>Standın üzerinde QR kod da var. Aynı menü açılır, müşteri kamerasını tutması yeter.</p>
+        </details>
+        <details>
+          <summary>Mevcut adisyon programımı bırakmam gerekir mi?</summary>
+          <p>Hayır. Siparişler Tapzy ekranına düşer. Adisyon ve POS programlarıyla bağlantı yol haritamızda.</p>
+        </details>
+        <details>
+          <summary>Ödeme nasıl çalışacak?</summary>
+          <p>Ödeme, lisanslı ödeme kuruluşları üzerinden yapılacak. Kart bilgisi Tapzy'de tutulmayacak. Ödeme paketi şu an geliştirme aşamasında.</p>
+        </details>
+        <details>
+          <summary>Kurulum ne kadar sürer?</summary>
+          <p>Menünü bize gönder, standı birlikte yerleştirelim. Hedefimiz menünü 10 dakikada yayına almak.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="pilot">
+    <div class="wrap">
+      <div class="glass pilot reveal">
+        <div>
+          <h2>İlk 5 kafeden biri ol.</h2>
+          <p class="sub">Kurulumu biz yapıyoruz. Taahhüt yok, memnun kalmazsan bırakırsın. Karşılığında görüşünü ve deneyimini paylaşmanı istiyoruz.</p>
+        </div>
+        <form id="pilot-form" hidden>
+          <label>İşletme adı<input name="biz" required autocomplete="organization"></label>
+          <label>Telefon<input name="tel" type="tel" required autocomplete="tel"></label>
+          <button class="btn primary" type="submit">Başvuruyu gönder</button>
+        </form>
+        <p id="pilot-soon" class="soon">Pilot başvuruları çok yakında açılıyor.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#mark"/></svg><span>tapzy</span></a>
+    <p>© 2026 Tapzy. Masana dokun, siparişin gelsin.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
