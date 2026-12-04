@@ -64,6 +64,34 @@
     }, { passive: true });
     request();
 
+    // Smooth scroll: fare tekerleği ve menü bağlantıları yumuşakça ilerler (dokunmatikte yerel kaydırma kalır)
+    if (fine) {
+      root.style.scrollBehavior = 'auto';
+      let target = scrollY, cur = scrollY, raf = 0, last = 0;
+      const limit = () => root.scrollHeight - innerHeight;
+      const glide = now => {
+        cur += (target - cur) * (1 - Math.exp(-Math.min(now - last, 100) / 120));
+        last = now;
+        if (Math.abs(target - cur) < 0.5) { cur = target; raf = 0; } else raf = requestAnimationFrame(glide);
+        scrollTo(0, cur);
+      };
+      const go = y => { target = clamp(y, 0, limit()); if (!raf) { cur = scrollY; last = performance.now(); raf = requestAnimationFrame(glide); } };
+      addEventListener('wheel', e => {
+        if (e.ctrlKey) return;
+        e.preventDefault();
+        go(target + e.deltaY * (e.deltaMode === 1 ? 32 : 1));
+      }, { passive: false });
+      addEventListener('scroll', () => { if (!raf) target = cur = scrollY; }, { passive: true });
+      document.addEventListener('click', e => {
+        const a = e.target.closest && e.target.closest('a[href^="#"]');
+        const el = a && document.querySelector(a.getAttribute('href'));
+        if (!el) return;
+        e.preventDefault();
+        history.pushState(null, '', a.getAttribute('href'));
+        go(el.getBoundingClientRect().top + scrollY - parseFloat(getComputedStyle(el).scrollMarginTop));
+      });
+    }
+
     if (fine) {
       // Kartlar imlece doğru eğilir, düğmeler imleci hafifçe çeker
       document.addEventListener('pointermove', e => {
