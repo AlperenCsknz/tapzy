@@ -37,7 +37,8 @@
   <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
-<div class="orbs" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i></div>
+<div class="progress" aria-hidden="true"></div>
+<div class="orbs" aria-hidden="true"><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="glow"></i></div>
 
 <header class="nav glass">
   <a class="brand" href="#top" aria-label="Tapzy ana sayfa">
@@ -70,7 +71,7 @@
         </p>
       </div>
 
-      <div class="stage" role="img" aria-label="Telefon masadaki Tapzy standına yaklaşıyor ve kafenin menüsü açılıyor">
+      <div class="stage" data-speed="-.1" role="img" aria-label="Telefon masadaki Tapzy standına yaklaşıyor ve kafenin menüsü açılıyor">
         <i class="ring r1"></i><i class="ring r2"></i><i class="ring r3"></i>
         <div class="phone">
           <div class="screen">
@@ -105,17 +106,17 @@
       <h2 class="reveal">Üç adımda sipariş.</h2>
       <p class="sub reveal">Müşteri hiçbir şey kurmaz. Telefonun kamerası ya da NFC'si yeter.</p>
       <ol class="steps">
-        <li class="glass step reveal">
+        <li class="glass tilt step reveal">
           <span class="ico"><svg><use href="#nfc"/></svg></span>
           <h3><span class="n">1</span>Dokun</h3>
           <p>Telefonu masadaki Tapzy standına yaklaştır. Menü tarayıcıda anında açılır.</p>
         </li>
-        <li class="glass step reveal">
+        <li class="glass tilt step reveal">
           <span class="ico"><svg><use href="#list"/></svg></span>
           <h3><span class="n">2</span>Seç</h3>
           <p>Fotoğraflı menüden ürünleri sepete ekle, not yaz, dilini seç.</p>
         </li>
-        <li class="glass step reveal">
+        <li class="glass tilt step reveal">
           <span class="ico"><svg><use href="#card"/></svg></span>
           <h3><span class="n">3</span>Öde</h3>
           <p>Hesabı masadan öde ya da garsona bırak. İstersen arkadaşlarınla böl.</p>
@@ -130,7 +131,7 @@
       <p class="sub reveal">Kafe sahibi için gereken her şey tek panelde. Aşağıdaki ekranlar örnektir.</p>
 
       <div class="bento">
-        <article class="glass card b-menu reveal">
+        <article class="glass tilt card b-menu reveal">
           <h3>Menü saniyeler içinde güncellenir</h3>
           <p>Fiyatı değiştir, ürünü "tükendi" yap. Basılı menü yenilemeye gerek kalmaz.</p>
           <div class="mini editor" aria-hidden="true">
@@ -141,7 +142,7 @@
           </div>
         </article>
 
-        <article class="glass card b-order reveal">
+        <article class="glass tilt card b-order reveal">
           <h3>Sipariş mutfağa anında düşer</h3>
           <p>Garson yetişemese de masa beklemez.</p>
           <div class="mini ticket" aria-hidden="true">
@@ -151,7 +152,7 @@
           </div>
         </article>
 
-        <article class="glass card b-split reveal">
+        <article class="glass tilt card b-split reveal">
           <h3>Hesap kişilere bölünür</h3>
           <p>Kimse hesap makinesi çıkarmaz.</p>
           <div class="mini split" aria-hidden="true">
@@ -161,13 +162,13 @@
           </div>
         </article>
 
-        <article class="glass card b-lang reveal">
+        <article class="glass tilt card b-lang reveal">
           <h3>Turist de rahat sipariş verir</h3>
           <p>Menü, müşterinin telefonunun diliyle açılır.</p>
           <div class="mini langs" aria-hidden="true"><span class="on">TR</span><span>EN</span><span>DE</span><span>AR</span><span>RU</span></div>
         </article>
 
-        <article class="glass card b-stats reveal">
+        <article class="glass tilt card b-stats reveal">
           <h3>Ne sattığını görürsün</h3>
           <p>Masa bazlı satış ve en çok sipariş edilen ürünler. Ek satış önerileri de buradan yönetilir.</p>
           <div class="mini bars" aria-hidden="true">
@@ -186,7 +187,7 @@
       <p class="sub reveal">Pilot dönemde ücretsiz. Fiyatları pilot sonrası kafe sahipleriyle birlikte belirleyeceğiz.</p>
 
       <div class="plans">
-        <article class="glass plan reveal">
+        <article class="glass tilt plan reveal">
           <h3>Başlangıç</h3>
           <p class="tag">Dijital menü</p>
           <ul class="ticks">
@@ -199,7 +200,7 @@
           <p class="price-note">Pilotta ücretsiz</p>
         </article>
 
-        <article class="glass plan feat reveal">
+        <article class="glass tilt plan feat reveal">
           <h3>Sipariş</h3>
           <p class="tag">Asıl paket</p>
           <ul class="ticks">
@@ -212,7 +213,7 @@
           <p class="price-note">Pilotta ücretsiz</p>
         </article>
 
-        <article class="glass plan reveal">
+        <article class="glass tilt plan reveal">
           <h3>Ödeme</h3>
           <p class="tag">Geliştiriliyor</p>
           <ul class="ticks">
